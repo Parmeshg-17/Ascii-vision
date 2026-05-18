@@ -1,0 +1,4 @@
+{
+  "buildCommand": "cd Ascii-vision && npm install && npm run build",
+  "outputDirectory": "Ascii-vision/dist"
+}
